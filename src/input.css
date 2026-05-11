@@ -1,0 +1,16 @@
+@import "tailwindcss" ;
+
+/* menambahkan warna primary dan secondary */
+@theme {
+    --color-biru-dark: #011E2D;
+    --color-biru-muda: #38BDF8;
+    
+}
+
+@font-face {
+    font-family:'Jersey';
+    font-style: 'normal';
+    font-weight: '200 700';
+    font-display: 'swap';
+    src: url('/font/Jersey_10.ttf') format('ttf');
+}
